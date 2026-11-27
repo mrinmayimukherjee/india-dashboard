@@ -1,6 +1,6 @@
 # Verification
 
-Generated: 2026-11-27 22:32 UTC · Last successful refresh: 2026-11-27T22:32:29Z
+Generated: 2026-11-27 22:38 UTC · Last successful refresh: 2026-11-27T22:38:17Z
 
 ## 1. One observation per series (check by hand)
 
@@ -78,7 +78,7 @@ Note: the BIS index is flat for Aug–Oct 2025 (identical values), which looks l
 
 FBIL values were read by hand from the RBI Weekly Statistical Supplement (https://www.rbi.org.in/scripts/BS_NSDPDisplay.aspx?param=4, released 20 Nov 2026).
 
-**Why the numbers differ.** The rupee trades continuously, so each source's value depends on *when* it is fixed. The Fed's H.10 rate is the noon buying rate in New York. The RBI/FBIL reference rate is fixed around 1:30 pm in Mumbai, roughly 9.5–10.5 hours earlier. The BIS daily series moves almost one-for-one with the Fed's (gaps of about 0.01–0.02 INR, i.e. rounding and source timing), but differs from the Mumbai fixing by up to ~0.3 INR on volatile days (e.g. 30 Oct 2026, when the rupee moved during the New York session). These gaps are timing effects, not data errors. The dashboard uses BIS because H.10 is published with about a one-week lag.
+**Why the numbers differ.** The rupee trades continuously, so each source's value depends on *when* it is fixed. The Fed's H.10 rate is the noon buying rate in New York. The RBI/FBIL reference rate is fixed around 1:30 pm in Mumbai, roughly 9.5–10.5 hours earlier. The BIS daily series moves almost one-for-one with the Fed's (gaps of 0.03 INR or less, i.e. rounding and source timing), but differs from the Mumbai fixing by up to ~0.3 INR on volatile days (e.g. 30 Oct 2026, when the rupee moved during the New York session). These gaps are timing effects, not data errors. The dashboard uses BIS because H.10 is published with about a one-week lag.
 
 ## 5. Reserves: the +11.6% three-month change (June → September 2026)
 
@@ -105,7 +105,7 @@ Three series reach the dashboard through FRED. Each was also checked by hand aga
 
 ## 7. Latest refresh (from refresh_log.csv)
 
-Run at 2026-11-27T22:32:29Z: 12/12 series fetched successfully.
+Run at 2026-11-27T22:38:17Z: 12/12 series fetched successfully.
 
 | Series | Status | Latest obs | Latest value | Rows |
 |---|---|---|---|---|
