@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-11-23",
+  "method": "Each value was read directly from the source endpoint listed in verification.md (BIS SDMX API, FRED CSV, IMF DataMapper API) before the first automated run.",
+  "checks": [
+    {"series": "inr_usd",     "date": "2026-11-17", "value": 93.475293},
+    {"series": "reer",        "date": "2026-10-01", "value": 91.28},
+    {"series": "reserves",    "date": "2026-09-01", "value": 631719.8419716847},
+    {"series": "reserves",    "date": "2026-06-01", "value": 566002.4051291485},
+    {"series": "imports",     "date": "2026-09-01", "value": 72892320000.0},
+    {"series": "cpi_index",   "date": "2026-09-01", "value": 237.074084},
+    {"series": "cpi_yoy_pub", "date": "2026-09-01", "value": 5.542703},
+    {"series": "policy_in",   "date": "2026-10-19", "value": 5.5},
+    {"series": "policy_us",   "date": "2026-10-20", "value": 3.875},
+    {"series": "y10_in",      "date": "2026-10-01", "value": 7.38},
+    {"series": "y10_us",      "date": "2026-11-19", "value": 5.04},
+    {"series": "ca_gdp",      "date": "2026-01-01", "value": -1.5},
+    {"series": "dexinus",     "date": "2026-11-06", "value": 93.91}
+  ]
+}
