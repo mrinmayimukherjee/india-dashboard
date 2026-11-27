@@ -343,10 +343,10 @@ def build_html(o, figs, status):
         trs.append(f"<tr>{pcell}<td>{esc(name)}</td><td class='val'>{esc(val)}</td>"
                    f"<td>{badge(sig[key], word)}</td><td class='detail'>{esc(detail)}{esc(stl)}</td></tr>")
 
-    verdict_line = (f"{o['verdict']} — rupee {sc.PILLAR_WORDS['Pressure'][pil['Pressure']]}; "
+    verdict_line = (f"{o['verdict']} — rupee under {sc.PILLAR_WORDS['Pressure'][pil['Pressure']]}; "
                     f"buffers {sc.PILLAR_WORDS['Buffers'][pil['Buffers']]}; "
-                    f"policy room {sc.PILLAR_WORDS['Policy room'][pil['Policy room']]} "
-                    f"(real repo {rr['value']:+.1f} pp, CPI {cp['value']:.1f}%).")
+                    f"policy room: {sc.PILLAR_WORDS['Policy room'][pil['Policy room']]} "
+                    f"(real repo {rr['value']:+.2f} pp, CPI {cp['value']:.2f}%).")
 
     summary = [
         f"<b>Rupee:</b> {i3['level']:.2f} per USD, {'weaker' if i3['value'] > 0 else 'stronger'} by "
@@ -370,7 +370,7 @@ def build_html(o, figs, status):
     cards.append(chart_card(1, "Rupee vs US dollar (INR per USD)", figs["inr_usd"],
         m("inr_usd", "None for the chart. Scorecard uses the % change vs the last observation on/before the date 3 months earlier.",
           [("Quotation", "<b>INR per 1 USD — a rise means the rupee is depreciating.</b> "
-                         "BIS daily values track the Fed's New York rate within about 0.02 INR; the RBI/FBIL Mumbai reference rate can differ by up to ~0.3 INR on volatile days (see verification.md).")]),
+                         "BIS daily values track the Fed's New York rate within about 0.03 INR; the RBI/FBIL Mumbai reference rate can differ by up to ~0.3 INR on volatile days (see verification.md).")]),
         st.get("inr_usd", {})))
     cards.append(chart_card(2, "Real effective exchange rate (broad, 64 economies)", figs["reer"],
         m("reer", "None. Dotted line = trailing 60-month average; scorecard uses % gap of latest value from it.",
@@ -581,7 +581,7 @@ def build_verification(o, status):
               "**Why the numbers differ.** The rupee trades continuously, so each source's value depends on *when* it is fixed. "
               "The Fed's H.10 rate is the noon buying rate in New York. The RBI/FBIL reference rate is fixed around 1:30 pm in Mumbai, "
               "roughly 9.5–10.5 hours earlier. The BIS daily series moves almost one-for-one with the Fed's "
-              "(gaps of about 0.01–0.02 INR, i.e. rounding and source timing), but differs from the Mumbai fixing by up to ~0.3 INR "
+              "(gaps of 0.03 INR or less, i.e. rounding and source timing), but differs from the Mumbai fixing by up to ~0.3 INR "
               "on volatile days (e.g. 30 Oct 2026, when the rupee moved during the New York session). These gaps are timing effects, not data errors. "
               "The dashboard uses BIS because H.10 is published with about a one-week lag."]
 
