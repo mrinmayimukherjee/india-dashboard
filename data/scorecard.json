@@ -1,0 +1,24 @@
+{
+  "signals": {
+    "inr_3m": "green",
+    "reer_gap": "amber",
+    "spread_gap": "amber",
+    "reserves_3m": "green",
+    "import_cover": "green",
+    "ca_gdp": "green",
+    "cpi_yoy": "amber",
+    "real_repo": "red"
+  },
+  "pillars": {
+    "Pressure": "amber",
+    "Buffers": "green",
+    "Policy room": "red"
+  },
+  "averages": {
+    "Pressure": 0.6666666666666666,
+    "Buffers": 0.0,
+    "Policy room": 1.5
+  },
+  "verdict": "WATCH",
+  "built_utc": "2026-11-27T22:28:07Z"
+}

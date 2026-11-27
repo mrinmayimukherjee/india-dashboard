@@ -1,0 +1,78 @@
+{
+  "series": {
+    "inr_usd": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "reer": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "reserves": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "imports": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "cpi_index": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "cpi_yoy_pub": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "policy_in": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "policy_us": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "y10_in": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "y10_us": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "ca_gdp": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    },
+    "dexinus": {
+      "last_attempt_utc": "2026-11-27T22:27:59Z",
+      "status": "ok",
+      "last_success_utc": "2026-11-27T22:27:59Z",
+      "message": ""
+    }
+  },
+  "last_run_utc": "2026-11-27T22:27:59Z",
+  "last_successful_refresh_utc": "2026-11-27T22:27:59Z"
+}
