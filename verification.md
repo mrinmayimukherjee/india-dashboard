@@ -1,6 +1,6 @@
 # Verification
 
-Generated: 2026-11-27 22:28 UTC · Last successful refresh: 2026-11-27T22:27:59Z
+Generated: 2026-11-27 22:32 UTC · Last successful refresh: 2026-11-27T22:32:29Z
 
 ## 1. One observation per series (check by hand)
 
@@ -105,7 +105,7 @@ Three series reach the dashboard through FRED. Each was also checked by hand aga
 
 ## 7. Latest refresh (from refresh_log.csv)
 
-Run at 2026-11-27T22:27:59Z: 12/12 series fetched successfully.
+Run at 2026-11-27T22:32:29Z: 12/12 series fetched successfully.
 
 | Series | Status | Latest obs | Latest value | Rows |
 |---|---|---|---|---|
