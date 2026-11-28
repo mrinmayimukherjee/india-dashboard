@@ -54,3 +54,43 @@ Built with Claude (an AI coding agent) in three rounds. The instructions below a
 > 3. Footnote: note that CPI and the real repo rate both draw on inflation, so it is weighted twice in that pillar.
 > 4. Make boundaries explicit in code and footnote (lower bound inclusive, e.g. pillar average 0.5–1.0 inclusive = amber).
 > Proceed to Phase 2.
+
+## Round 4: checks before publishing
+
+> Confirm that it covers everything mentioned in the assignment.
+
+> Yes, please check [the series republished by FRED against their original sources] before I build this in GitHub.
+
+## Round 5: design iterations
+
+> I don't like the visual of this. Can we work on making it easier to read?
+
+> It looks like a PDF, not a dashboard.
+
+> Can you do better in colors etc.?
+
+## Round 6: alignment with the course
+
+> [Pasted the list of course topics.] These are the topics taught in class. Can you do an assessment of alignment of the dashboard with these?
+
+> Should we update the dashboard?
+
+> I'm ok to redo it.
+
+Result: added rupee volatility with a random-walk 95% range (§5, §7), covered interest parity and carry trade, expected vs realised (§12, §14), the exact Fisher equation for the real repo rate (§2), a monetary-trilemma note (§4) and a "Course link" line on every chart. The 8 scored indicators and their thresholds did not change.
+
+## Round 7: make it make sense
+
+> Can we make it more visually appealing?
+
+> Is it fully aligned with the class concepts?
+
+> No, I want to create a dashboard that makes sense. It's not supposed to be a checklist from the class slides.
+
+Result: removed the per-chart "course link" notes and side remarks, folded the volatility panel into chart 1's subtitle, and added a generated three-sentence answer to the question at the top. Kept the analysis that answers the question: the random-walk range for the rupee and the carry-trade chart.
+
+## Round 8: a real monitor, not an assignment page
+
+> What's with the long answer below it? Instead of the question mentioned like this, let's make a valid dashboard, not an assignment dashboard.
+
+Result: replaced the question headline and the generated paragraph with a compact status panel (overall status, signal counts, latest data dates). Renamed sections to "Key indicators" and "Methodology". The research question is recorded in README.md and this file.
