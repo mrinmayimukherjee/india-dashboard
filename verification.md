@@ -1,6 +1,6 @@
 # Verification
 
-Generated: 2026-11-28 22:52 UTC · Last successful refresh: 2026-11-28T22:51:51Z
+Generated: 2026-11-28 22:55 UTC · Last successful refresh: 2026-11-28T22:55:48Z
 
 ## 1. One observation per series (check by hand)
 
@@ -122,7 +122,7 @@ Policy rates stand in for 12-month money-market rates, so the CIP forward is ind
 
 ## 8. Latest refresh (from refresh_log.csv)
 
-Run at 2026-11-28T22:51:51Z: 12/12 series fetched successfully.
+Run at 2026-11-28T22:55:48Z: 12/12 series fetched successfully.
 
 | Series | Status | Latest obs | Latest value | Rows |
 |---|---|---|---|---|
