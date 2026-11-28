@@ -1,6 +1,6 @@
 # Verification
 
-Generated: 2026-11-28 11:49 UTC · Last successful refresh: 2026-11-28T11:49:43Z
+Generated: 2026-11-28 22:52 UTC · Last successful refresh: 2026-11-28T22:51:51Z
 
 ## 1. One observation per series (check by hand)
 
@@ -103,9 +103,26 @@ Three series reach the dashboard through FRED. Each was also checked by hand aga
 | Goods imports, Sep 2026 | USD 72.89 bn (seasonally adjusted) | Ministry of Commerce, PIB release for September 2026 (15 Oct 2026) | **USD 74.61 bn** (not seasonally adjusted, quick estimate) | −1.72 bn (−2.3%) | The OECD series is seasonally adjusted; September is a seasonally strong import month (festival gold), so the adjusted value is lower. |
 | India 10-year yield, Oct 2026 | 7.38% (OECD monthly average) | RBI WSS: FBIL 10-year G-Sec par yield, weeks ended 16, 23, 30 Oct 2026 (https://www.rbi.org.in/scripts/BS_NSDPDisplay.aspx?param=4) | **7.40%, 7.52%, 7.45%** | OECD average is 0.02–0.14 pp below these week-end readings | OECD averages all trading days in October, including the first two weeks (not shown on the RBI page), and uses a benchmark bond rather than the FBIL par-yield curve. A gap of about 0.1 pp is within normal range. |
 
-## 7. Latest refresh (from refresh_log.csv)
+## 7. Derived analytics (transformations of the series above; not scorecard inputs)
 
-Run at 2026-11-28T11:49:43Z: 12/12 series fetched successfully.
+| Quantity | Formula | Inputs | Result |
+|---|---|---|---|
+| Real repo rate (exact Fisher) | (1 + R)/(1 + π) − 1 | R = 5.50%, π = 5.5427% | -0.0405 pp (approximation R − π = -0.0427 pp) |
+| 3-month log change, INR/USD | ln(S<sub>t</sub>/S<sub>t−3m</sub>) | S = 92.9189 on 2026-11-24 | -3.006% |
+| 12-month volatility | sd(daily log changes, 252 days) × √252 | 3811 daily changes available | 5.30% |
+| Random-walk 95% range, 3 months | S × exp(±2σ√0.25) | S = 92.9189, σ = 5.30% | 88.12 – 97.98 |
+| Random-walk 95% range, 12 months | S × exp(±2σ√1) | same | 83.57 – 103.31 |
+| 12-month forward (CIP) | F = S(1 + R)/(1 + R*) | R = 5.500%, R* = 3.875% | 94.3725 |
+| Forward premium on USD | (R − R*)/(1 + R*) | same | +1.564% |
+| Expected 12-month carry | (1 + R)/(1 + R*) − 1 | same | +1.564% |
+| Carry ÷ volatility | expected carry / σ | | 0.295 |
+| Realised carry, 12 months to 2026-10 | (1 + R)/(1 + R*) × S<sub>t−12</sub>/S<sub>t</sub> − 1 | rates and S set 12 months earlier | -5.105% |
+
+Policy rates stand in for 12-month money-market rates, so the CIP forward is indicative. Actual onshore INR forwards also reflect India's capital controls.
+
+## 8. Latest refresh (from refresh_log.csv)
+
+Run at 2026-11-28T22:51:51Z: 12/12 series fetched successfully.
 
 | Series | Status | Latest obs | Latest value | Rows |
 |---|---|---|---|---|
