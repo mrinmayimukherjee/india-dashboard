@@ -1,6 +1,6 @@
 # Verification
 
-Generated: 2026-11-30 13:44 UTC · Last successful refresh: 2026-11-30T13:44:34Z
+Generated: 2026-12-01 21:09 UTC · Last successful refresh: 2026-12-01T21:08:53Z
 
 ## 1. One observation per series (check by hand)
 
@@ -17,9 +17,9 @@ Open the source link, find the date, and compare with the value below.
 | RBI policy repo rate (`policy_in`) | 2026-10-19 | 5.5 (% per year) | [link](https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.IN?format=csv&startPeriod=2012-01-01` |
 | US Fed policy rate (`policy_us`) | 2026-11-24 | 3.875 (% per year) | [link](https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.US) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US?format=csv&startPeriod=2012-01-01` |
 | India 10-year government bond yield (`y10_in`) | 2026-10-01 | 7.38 (% per year) | [link](https://fred.stlouisfed.org/series/INDIRLTLT01STM) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDIRLTLT01STM&cosd=2008-01-01` |
-| US 10-year Treasury yield (`y10_us`) | 2026-11-25 | 4.85 (% per year) | [link](https://fred.stlouisfed.org/series/DGS10) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2008-01-01` |
+| US 10-year Treasury yield (`y10_us`) | 2026-11-27 | 4.94 (% per year) | [link](https://fred.stlouisfed.org/series/DGS10) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2008-01-01` |
 | Current account balance (`ca_gdp`) | 2026 (IMF projection) | -1.5 (% of GDP) | [link](https://www.imf.org/external/datamapper/BCA_NGDPD@WEO/IND) | `https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/IND` |
-| INR per USD, Fed H.10 (cross-check only) (`dexinus`) | 2026-11-20 | 92.67 (Indian rupees per 1 US dollar) | [link](https://fred.stlouisfed.org/series/DEXINUS) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXINUS&cosd=2025-01-01` |
+| INR per USD, Fed H.10 (cross-check only) (`dexinus`) | 2026-11-23 | 92.91 (Indian rupees per 1 US dollar) | [link](https://fred.stlouisfed.org/series/DEXINUS) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXINUS&cosd=2025-01-01` |
 
 ## 2. Values checked by hand against the original source
 
@@ -72,9 +72,9 @@ Note: the BIS index is flat for Aug–Oct 2025 (identical values), which looks l
 | 2026-10-30 | 94.9552 | 94.9400 | 95.25 | 0.015 | -0.295 |
 | 2026-11-06 | 93.9225 | 93.9100 | 94.14 | 0.013 | -0.217 |
 | 2026-11-13 | 94.2431 | 94.2400 | 94.20 | 0.003 | 0.043 |
-| 2026-11-18 | 93.4450 | 93.4700 | — | -0.025 | — |
 | 2026-11-19 | 93.2951 | 93.2900 | — | 0.005 | — |
 | 2026-11-20 | 92.6752 | 92.6700 | — | 0.005 | — |
+| 2026-11-23 | 92.9148 | 92.9100 | — | 0.005 | — |
 
 FBIL values were read by hand from the RBI Weekly Statistical Supplement (https://www.rbi.org.in/scripts/BS_NSDPDisplay.aspx?param=4, released 20 Nov 2026).
 
@@ -122,7 +122,7 @@ Policy rates stand in for 12-month money-market rates, so the CIP forward is ind
 
 ## 8. Latest refresh (from refresh_log.csv)
 
-Run at 2026-11-30T13:44:34Z: 12/12 series fetched successfully.
+Run at 2026-12-01T21:08:53Z: 12/12 series fetched successfully.
 
 | Series | Status | Latest obs | Latest value | Rows |
 |---|---|---|---|---|
@@ -135,6 +135,6 @@ Run at 2026-11-30T13:44:34Z: 12/12 series fetched successfully.
 | policy_in | ok | 2026-10-19 | 5.5 | 4030 |
 | policy_us | ok | 2026-11-24 | 3.875 | 5441 |
 | y10_in | ok | 2026-10-01 | 7.38 | 179 |
-| y10_us | ok | 2026-11-25 | 4.85 | 4728 |
+| y10_us | ok | 2026-11-27 | 4.94 | 4729 |
 | ca_gdp | ok | 2031-01-01 | -2.0 | 52 |
-| dexinus | ok | 2026-11-20 | 92.67 | 473 |
+| dexinus | ok | 2026-11-23 | 92.91 | 474 |
