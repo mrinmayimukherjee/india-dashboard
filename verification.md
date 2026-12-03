@@ -1,6 +1,6 @@
 # Verification
 
-Generated: 2026-12-01 21:09 UTC · Last successful refresh: 2026-12-01T21:08:53Z
+Generated: 2026-12-03 02:22 UTC · Last successful refresh: 2026-12-03T02:22:18Z
 
 ## 1. One observation per series (check by hand)
 
@@ -17,7 +17,7 @@ Open the source link, find the date, and compare with the value below.
 | RBI policy repo rate (`policy_in`) | 2026-10-19 | 5.5 (% per year) | [link](https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.IN?format=csv&startPeriod=2012-01-01` |
 | US Fed policy rate (`policy_us`) | 2026-11-24 | 3.875 (% per year) | [link](https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.US) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US?format=csv&startPeriod=2012-01-01` |
 | India 10-year government bond yield (`y10_in`) | 2026-10-01 | 7.38 (% per year) | [link](https://fred.stlouisfed.org/series/INDIRLTLT01STM) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDIRLTLT01STM&cosd=2008-01-01` |
-| US 10-year Treasury yield (`y10_us`) | 2026-11-27 | 4.94 (% per year) | [link](https://fred.stlouisfed.org/series/DGS10) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2008-01-01` |
+| US 10-year Treasury yield (`y10_us`) | 2026-12-01 | 5.06 (% per year) | [link](https://fred.stlouisfed.org/series/DGS10) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2008-01-01` |
 | Current account balance (`ca_gdp`) | 2026 (IMF projection) | -1.5 (% of GDP) | [link](https://www.imf.org/external/datamapper/BCA_NGDPD@WEO/IND) | `https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/IND` |
 | INR per USD, Fed H.10 (cross-check only) (`dexinus`) | 2026-11-23 | 92.91 (Indian rupees per 1 US dollar) | [link](https://fred.stlouisfed.org/series/DEXINUS) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXINUS&cosd=2025-01-01` |
 
@@ -122,7 +122,7 @@ Policy rates stand in for 12-month money-market rates, so the CIP forward is ind
 
 ## 8. Latest refresh (from refresh_log.csv)
 
-Run at 2026-12-01T21:08:53Z: 12/12 series fetched successfully.
+Run at 2026-12-03T02:22:18Z: 12/12 series fetched successfully.
 
 | Series | Status | Latest obs | Latest value | Rows |
 |---|---|---|---|---|
@@ -135,6 +135,6 @@ Run at 2026-12-01T21:08:53Z: 12/12 series fetched successfully.
 | policy_in | ok | 2026-10-19 | 5.5 | 4030 |
 | policy_us | ok | 2026-11-24 | 3.875 | 5441 |
 | y10_in | ok | 2026-10-01 | 7.38 | 179 |
-| y10_us | ok | 2026-11-27 | 4.94 | 4729 |
+| y10_us | ok | 2026-12-01 | 5.06 | 4731 |
 | ca_gdp | ok | 2031-01-01 | -2.0 | 52 |
 | dexinus | ok | 2026-11-23 | 92.91 | 474 |
