@@ -1,6 +1,6 @@
 # Verification
 
-Generated: 2026-12-03 02:22 UTC · Last successful refresh: 2026-12-03T02:22:18Z
+Generated: 2026-12-04 04:20 UTC · Last successful refresh: 2026-12-04T04:20:22Z
 
 ## 1. One observation per series (check by hand)
 
@@ -8,16 +8,16 @@ Open the source link, find the date, and compare with the value below.
 
 | Series | Date | Value in dashboard data | Human-readable source | Exact API URL |
 |---|---|---|---|---|
-| INR per USD (daily) (`inr_usd`) | 2026-11-24 | 92.9189 (Indian rupees per 1 US dollar) | [link](https://data.bis.org/topics/XRU/BIS%2CWS_XRU%2C1.0/D.IN.INR.A) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_XRU/1.0/D.IN.INR.A?format=csv&startPeriod=2012-01-01` |
+| INR per USD (daily) (`inr_usd`) | 2026-12-01 | 92.5033 (Indian rupees per 1 US dollar) | [link](https://data.bis.org/topics/XRU/BIS%2CWS_XRU%2C1.0/D.IN.INR.A) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_XRU/1.0/D.IN.INR.A?format=csv&startPeriod=2012-01-01` |
 | Real effective exchange rate, broad (`reer`) | 2026-10-01 | 91.28 (Index, 2020 = 100) | [link](https://data.bis.org/topics/EER/BIS%2CWS_EER%2C1.0/M.R.B.IN) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_EER/1.0/M.R.B.IN?format=csv&startPeriod=2008-01` |
 | Total reserves excluding gold (`reserves`) | 2026-09-01 | 631,720 (US dollars, millions (shown as USD bn)) | [link](https://fred.stlouisfed.org/series/TRESEGINM052N) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=TRESEGINM052N&cosd=2008-01-01` |
 | Goods imports, value (`imports`) | 2026-09-01 | 7.28923e+10 (US dollars, monthly level, seasonally adjusted) | [link](https://fred.stlouisfed.org/series/XTIMVA01INM667S) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=XTIMVA01INM667S&cosd=2008-01-01` |
 | Consumer prices, index (`cpi_index`) | 2026-09-01 | 237.074 (Index level (BIS unit 628; base period not stated in the API)) | [link](https://data.bis.org/topics/CPI/BIS%2CWS_LONG_CPI%2C1.0/M.IN.628) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.IN.628?format=csv&startPeriod=2008-01` |
 | Consumer prices, YoY % (published) (`cpi_yoy_pub`) | 2026-09-01 | 5.5427 (% change, year on year) | [link](https://data.bis.org/topics/CPI/BIS%2CWS_LONG_CPI%2C1.0/M.IN.771) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.IN.771?format=csv&startPeriod=2008-01` |
 | RBI policy repo rate (`policy_in`) | 2026-10-19 | 5.5 (% per year) | [link](https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.IN?format=csv&startPeriod=2012-01-01` |
-| US Fed policy rate (`policy_us`) | 2026-11-24 | 3.875 (% per year) | [link](https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.US) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US?format=csv&startPeriod=2012-01-01` |
+| US Fed policy rate (`policy_us`) | 2026-11-30 | 3.875 (% per year) | [link](https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.US) | `https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US?format=csv&startPeriod=2012-01-01` |
 | India 10-year government bond yield (`y10_in`) | 2026-10-01 | 7.38 (% per year) | [link](https://fred.stlouisfed.org/series/INDIRLTLT01STM) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDIRLTLT01STM&cosd=2008-01-01` |
-| US 10-year Treasury yield (`y10_us`) | 2026-12-01 | 5.06 (% per year) | [link](https://fred.stlouisfed.org/series/DGS10) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2008-01-01` |
+| US 10-year Treasury yield (`y10_us`) | 2026-12-02 | 5.07 (% per year) | [link](https://fred.stlouisfed.org/series/DGS10) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2008-01-01` |
 | Current account balance (`ca_gdp`) | 2026 (IMF projection) | -1.5 (% of GDP) | [link](https://www.imf.org/external/datamapper/BCA_NGDPD@WEO/IND) | `https://www.imf.org/external/datamapper/api/v1/BCA_NGDPD/IND` |
 | INR per USD, Fed H.10 (cross-check only) (`dexinus`) | 2026-11-23 | 92.91 (Indian rupees per 1 US dollar) | [link](https://fred.stlouisfed.org/series/DEXINUS) | `https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXINUS&cosd=2025-01-01` |
 
@@ -108,33 +108,33 @@ Three series reach the dashboard through FRED. Each was also checked by hand aga
 | Quantity | Formula | Inputs | Result |
 |---|---|---|---|
 | Real repo rate (exact Fisher) | (1 + R)/(1 + π) − 1 | R = 5.50%, π = 5.5427% | -0.0405 pp (approximation R − π = -0.0427 pp) |
-| 3-month log change, INR/USD | ln(S<sub>t</sub>/S<sub>t−3m</sub>) | S = 92.9189 on 2026-11-24 | -3.006% |
-| 12-month volatility | sd(daily log changes, 252 days) × √252 | 3811 daily changes available | 5.30% |
-| Random-walk 95% range, 3 months | S × exp(±2σ√0.25) | S = 92.9189, σ = 5.30% | 88.12 – 97.98 |
-| Random-walk 95% range, 12 months | S × exp(±2σ√1) | same | 83.57 – 103.31 |
-| 12-month forward (CIP) | F = S(1 + R)/(1 + R*) | R = 5.500%, R* = 3.875% | 94.3725 |
+| 3-month log change, INR/USD | ln(S<sub>t</sub>/S<sub>t−3m</sub>) | S = 92.5033 on 2026-12-01 | -2.612% |
+| 12-month volatility | sd(daily log changes, 252 days) × √252 | 3816 daily changes available | 5.42% |
+| Random-walk 95% range, 3 months | S × exp(±2σ√0.25) | S = 92.5033, σ = 5.42% | 87.63 – 97.65 |
+| Random-walk 95% range, 12 months | S × exp(±2σ√1) | same | 83.01 – 103.09 |
+| 12-month forward (CIP) | F = S(1 + R)/(1 + R*) | R = 5.500%, R* = 3.875% | 93.9504 |
 | Forward premium on USD | (R − R*)/(1 + R*) | same | +1.564% |
 | Expected 12-month carry | (1 + R)/(1 + R*) − 1 | same | +1.564% |
-| Carry ÷ volatility | expected carry / σ | | 0.295 |
+| Carry ÷ volatility | expected carry / σ | | 0.289 |
 | Realised carry, 12 months to 2026-10 | (1 + R)/(1 + R*) × S<sub>t−12</sub>/S<sub>t</sub> − 1 | rates and S set 12 months earlier | -5.105% |
 
 Policy rates stand in for 12-month money-market rates, so the CIP forward is indicative. Actual onshore INR forwards also reflect India's capital controls.
 
 ## 8. Latest refresh (from refresh_log.csv)
 
-Run at 2026-12-03T02:22:18Z: 12/12 series fetched successfully.
+Run at 2026-12-04T04:20:22Z: 12/12 series fetched successfully.
 
 | Series | Status | Latest obs | Latest value | Rows |
 |---|---|---|---|---|
-| inr_usd | ok | 2026-11-24 | 92.918909 | 3812 |
+| inr_usd | ok | 2026-12-01 | 92.503255 | 3817 |
 | reer | ok | 2026-10-01 | 91.28 | 226 |
 | reserves | ok | 2026-09-01 | 631719.841972 | 225 |
 | imports | ok | 2026-09-01 | 72892320000.0 | 225 |
 | cpi_index | ok | 2026-09-01 | 237.074084 | 225 |
 | cpi_yoy_pub | ok | 2026-09-01 | 5.542703 | 225 |
 | policy_in | ok | 2026-10-19 | 5.5 | 4030 |
-| policy_us | ok | 2026-11-24 | 3.875 | 5441 |
+| policy_us | ok | 2026-11-30 | 3.875 | 5444 |
 | y10_in | ok | 2026-10-01 | 7.38 | 179 |
-| y10_us | ok | 2026-12-01 | 5.06 | 4731 |
+| y10_us | ok | 2026-12-02 | 5.07 | 4732 |
 | ca_gdp | ok | 2031-01-01 | -2.0 | 52 |
 | dexinus | ok | 2026-11-23 | 92.91 | 474 |
