@@ -1,78 +1,78 @@
 {
   "series": {
     "inr_usd": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "reer": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "reserves": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "imports": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "cpi_index": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "cpi_yoy_pub": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "policy_in": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "policy_us": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "y10_in": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "y10_us": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "ca_gdp": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     },
     "dexinus": {
-      "last_attempt_utc": "2026-12-04T04:20:22Z",
+      "last_attempt_utc": "2026-12-05T11:59:45Z",
       "status": "ok",
-      "last_success_utc": "2026-12-04T04:20:22Z",
+      "last_success_utc": "2026-12-05T11:59:45Z",
       "message": ""
     }
   },
-  "last_run_utc": "2026-12-04T04:20:22Z",
-  "last_successful_refresh_utc": "2026-12-04T04:20:22Z"
+  "last_run_utc": "2026-12-05T11:59:45Z",
+  "last_successful_refresh_utc": "2026-12-05T11:59:45Z"
 }
