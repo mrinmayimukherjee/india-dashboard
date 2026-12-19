@@ -1,6 +1,6 @@
 # Verification
 
-Generated: 2026-12-18 09:40 UTC · Last successful refresh: 2026-12-18T09:39:19Z
+Generated: 2026-12-19 09:20 UTC · Last successful refresh: 2026-12-19T09:16:16Z
 
 ## 1. One observation per series (check by hand)
 
@@ -122,19 +122,19 @@ Policy rates stand in for 12-month money-market rates, so the CIP forward is ind
 
 ## 8. Latest refresh (from refresh_log.csv)
 
-Run at 2026-12-18T09:39:19Z: 12/12 series fetched successfully.
+Run at 2026-12-19T09:16:16Z: 7/12 series fetched successfully.
 
 | Series | Status | Latest obs | Latest value | Rows |
 |---|---|---|---|---|
 | inr_usd | ok | 2026-12-15 | 91.995248 | 3827 |
 | reer | ok | 2026-11-01 | 93.76 | 227 |
-| reserves | ok | 2026-10-01 | 614254.538924 | 226 |
-| imports | ok | 2026-10-01 | 86331570000.0 | 226 |
+| reserves | FAILED (kept last good data) | 2026-10-01 | 614254.538923561 | 226 |
+| imports | FAILED (kept last good data) | 2026-10-01 | 86331570000.0 | 226 |
 | cpi_index | ok | 2026-09-01 | 237.074084 | 225 |
 | cpi_yoy_pub | ok | 2026-09-01 | 5.542703 | 225 |
 | policy_in | ok | 2026-10-19 | 5.5 | 4030 |
 | policy_us | ok | 2026-12-15 | 4.125 | 5463 |
-| y10_in | ok | 2026-11-01 | 7.28 | 180 |
-| y10_us | ok | 2026-12-16 | 4.9 | 4742 |
+| y10_in | FAILED (kept last good data) | 2026-11-01 | 7.28 | 180 |
+| y10_us | FAILED (kept last good data) | 2026-12-16 | 4.9 | 4742 |
 | ca_gdp | ok | 2031-01-01 | -2.0 | 52 |
-| dexinus | ok | 2026-12-11 | 92.33 | 487 |
+| dexinus | FAILED (kept last good data) | 2026-12-11 | 92.33 | 487 |
