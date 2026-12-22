@@ -335,3 +335,15 @@ timestamp_utc,series,status,latest_obs_date,latest_value,rows,message
 2026-12-21T10:38:46Z,y10_us,FAILED (kept last good data),2026-12-16,4.9,4742,HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2008-01-01
 2026-12-21T10:38:46Z,ca_gdp,ok,2031-01-01,-2.0,52,
 2026-12-21T10:38:46Z,dexinus,FAILED (kept last good data),2026-12-11,92.33,487,HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXINUS&cosd=2025-01-01
+2026-12-22T10:17:03Z,inr_usd,ok,2026-12-15,91.995248,3827,
+2026-12-22T10:17:03Z,reer,ok,2026-11-01,93.76,227,
+2026-12-22T10:17:03Z,reserves,ok,2026-10-01,614254.538924,226,
+2026-12-22T10:17:03Z,imports,ok,2026-10-01,86331570000.0,226,
+2026-12-22T10:17:03Z,cpi_index,ok,2026-09-01,237.074084,225,
+2026-12-22T10:17:03Z,cpi_yoy_pub,ok,2026-09-01,5.542703,225,
+2026-12-22T10:17:03Z,policy_in,ok,2026-10-19,5.5,4030,
+2026-12-22T10:17:03Z,policy_us,ok,2026-12-15,4.125,5463,
+2026-12-22T10:17:03Z,y10_in,ok,2026-11-01,7.28,180,
+2026-12-22T10:17:03Z,y10_us,ok,2026-12-18,4.98,4744,
+2026-12-22T10:17:03Z,ca_gdp,ok,2031-01-01,-2.0,52,
+2026-12-22T10:17:03Z,dexinus,ok,2026-12-18,92.31,492,
