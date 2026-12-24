@@ -1,78 +1,78 @@
 {
   "series": {
     "inr_usd": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "stale",
       "last_success_utc": "2026-12-22T10:17:03Z",
       "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_XRU/1.0/D.IN.INR.A?format=csv&startPeriod=2012-01-01"
     },
     "reer": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "stale",
       "last_success_utc": "2026-12-22T10:17:03Z",
       "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_EER/1.0/M.R.B.IN?format=csv&startPeriod=2008-01"
     },
     "reserves": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "ok",
-      "last_success_utc": "2026-12-23T10:05:05Z",
+      "last_success_utc": "2026-12-24T10:26:19Z",
       "message": ""
     },
     "imports": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "ok",
-      "last_success_utc": "2026-12-23T10:05:05Z",
+      "last_success_utc": "2026-12-24T10:26:19Z",
       "message": ""
     },
     "cpi_index": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "stale",
       "last_success_utc": "2026-12-22T10:17:03Z",
       "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.IN.628?format=csv&startPeriod=2008-01"
     },
     "cpi_yoy_pub": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "stale",
       "last_success_utc": "2026-12-22T10:17:03Z",
       "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.IN.771?format=csv&startPeriod=2008-01"
     },
     "policy_in": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "stale",
       "last_success_utc": "2026-12-22T10:17:03Z",
       "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.IN?format=csv&startPeriod=2012-01-01"
     },
     "policy_us": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "stale",
       "last_success_utc": "2026-12-22T10:17:03Z",
       "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US?format=csv&startPeriod=2012-01-01"
     },
     "y10_in": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "ok",
-      "last_success_utc": "2026-12-23T10:05:05Z",
+      "last_success_utc": "2026-12-24T10:26:19Z",
       "message": ""
     },
     "y10_us": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "ok",
-      "last_success_utc": "2026-12-23T10:05:05Z",
+      "last_success_utc": "2026-12-24T10:26:19Z",
       "message": ""
     },
     "ca_gdp": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "ok",
-      "last_success_utc": "2026-12-23T10:05:05Z",
+      "last_success_utc": "2026-12-24T10:26:19Z",
       "message": ""
     },
     "dexinus": {
-      "last_attempt_utc": "2026-12-23T10:05:05Z",
+      "last_attempt_utc": "2026-12-24T10:26:19Z",
       "status": "ok",
-      "last_success_utc": "2026-12-23T10:05:05Z",
+      "last_success_utc": "2026-12-24T10:26:19Z",
       "message": ""
     }
   },
-  "last_run_utc": "2026-12-23T10:05:05Z",
-  "last_successful_refresh_utc": "2026-12-23T10:05:05Z"
+  "last_run_utc": "2026-12-24T10:26:19Z",
+  "last_successful_refresh_utc": "2026-12-24T10:26:19Z"
 }
