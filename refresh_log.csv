@@ -383,3 +383,15 @@ timestamp_utc,series,status,latest_obs_date,latest_value,rows,message
 2026-12-25T10:37:29Z,y10_us,ok,2026-12-22,5.02,4746,
 2026-12-25T10:37:29Z,ca_gdp,ok,2031-01-01,-2.0,52,
 2026-12-25T10:37:29Z,dexinus,ok,2026-12-18,92.31,492,
+2026-12-26T10:03:16Z,inr_usd,FAILED (kept last good data),2026-12-15,91.995248,3827,HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_XRU/1.0/D.IN.INR.A?format=csv&startPeriod=2012-01-01
+2026-12-26T10:03:16Z,reer,FAILED (kept last good data),2026-11-01,93.76,227,HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_EER/1.0/M.R.B.IN?format=csv&startPeriod=2008-01
+2026-12-26T10:03:16Z,reserves,ok,2026-10-01,614254.538924,226,
+2026-12-26T10:03:16Z,imports,ok,2026-10-01,86331570000.0,226,
+2026-12-26T10:03:16Z,cpi_index,FAILED (kept last good data),2026-09-01,237.074084,225,HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.IN.628?format=csv&startPeriod=2008-01
+2026-12-26T10:03:16Z,cpi_yoy_pub,FAILED (kept last good data),2026-09-01,5.542703,225,HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_LONG_CPI/1.0/M.IN.771?format=csv&startPeriod=2008-01
+2026-12-26T10:03:16Z,policy_in,FAILED (kept last good data),2026-10-19,5.5,4030,HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.IN?format=csv&startPeriod=2012-01-01
+2026-12-26T10:03:16Z,policy_us,FAILED (kept last good data),2026-12-15,4.125,5463,HTTPError: 503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/D.US?format=csv&startPeriod=2012-01-01
+2026-12-26T10:03:16Z,y10_in,ok,2026-11-01,7.28,180,
+2026-12-26T10:03:16Z,y10_us,ok,2026-12-22,5.02,4746,
+2026-12-26T10:03:16Z,ca_gdp,ok,2031-01-01,-2.0,52,
+2026-12-26T10:03:16Z,dexinus,ok,2026-12-18,92.31,492,
